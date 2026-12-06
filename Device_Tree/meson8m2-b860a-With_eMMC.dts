@@ -106,7 +106,7 @@
         		label = "b860a:green:lan";
         		gpios = <&gpio GPIOX_18 GPIO_ACTIVE_HIGH>;
         		linux,default-trigger = "netdev";
-        		linux,trigger-sources = <&ethmac>;
+        		trigger-sources = <&ethmac>;
         		linux,netdev-events = "link", "rx", "tx";
         		default-state = "off";
   	  	};
@@ -127,7 +127,7 @@
 
     		/* 设备IR状态灯：改其它用途 */
     		ir-status {
-        		label = "b860a:red:ir";
+        		label = "b860a:green:ir";
         		gpios = <&gpio_ao GPIOAO_3 GPIO_ACTIVE_HIGH>;
         		// linux,default-trigger = "rc-feedback"; /* 收到遥控信号就亮 */
         		linux,default-trigger = "heartbeat"; /* 改为系统心跳，系统活着就双闪，死机就停 */
