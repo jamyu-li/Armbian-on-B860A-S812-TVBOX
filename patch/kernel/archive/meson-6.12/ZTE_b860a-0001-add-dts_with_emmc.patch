@@ -209,7 +209,7 @@ index 000000000000..111111111111
 +			sound-dai = <&aiu AIU_HDMI CTRL_OUT>;
 +
 +			codec-0 {
-+				sound-dai = <&hdmi_tx 0>;
++				sound-dai = <&hdmi_tx>;
 +			};
 +		};
 +
