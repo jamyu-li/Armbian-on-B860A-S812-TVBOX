@@ -1,0 +1,24 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Jamyu <jamyu@163.com>
+Date: Sat, 1 Apr 2023 13:24:42 +0800
+Subject: ARM: dts: meson8b: Add DTS for ZTE B860A
+
+Signed-off-by: Jamyu <jamyu@163.com>
+---
+ arch/arm/boot/dts/amlogic/Makefile             |   1 +
+ 1 file changed, 1 insertions(+)
+
+diff --git a/arch/arm/boot/dts/amlogic/Makefile b/arch/arm/boot/dts/amlogic/Makefile
+index 111111111111..222222222222 100644
+--- a/arch/arm/boot/dts/amlogic/Makefile
++++ b/arch/arm/boot/dts/amlogic/Makefile
+@@ -6,5 +6,6 @@ dtb-$(CONFIG_MACH_MESON8) += \
+ 	meson8b-ec100.dtb \
+ 	meson8b-mxq.dtb \
+ 	meson8b-odroidc1.dtb \
+ 	meson8b-onecloud.dtb \
++	meson8m2-b860a.dtb \
+ 	meson8m2-mxiii-plus.dtb
+-- 
+Armbian
+
