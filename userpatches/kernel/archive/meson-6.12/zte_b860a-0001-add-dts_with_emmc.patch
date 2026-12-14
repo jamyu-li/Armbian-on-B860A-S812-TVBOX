@@ -5,15 +5,15 @@ Subject: ARM: dts: meson8b: Add DTS for ZTE B860A
 
 Signed-off-by: Jamyu <jamyu@163.com>
 ---
- arch/arm/boot/dts/amlogic/meson8m2-b860a.dts | 477 ++++++++++
- 1 files changed, 464 insertions(+)
+ arch/arm/boot/dts/amlogic/meson8m2-b860a.dts | 478 ++++++++++
+ 1 files changed, 478 insertions(+)
 
 diff --git a/arch/arm/boot/dts/amlogic/meson8m2-b860a.dts b/arch/arm/boot/dts/amlogic/meson8m2-b860a.dts
 new file mode 100644
 index 000000000000..111111111111
 --- /dev/null
 +++ b/arch/arm/boot/dts/amlogic/meson8m2-b860a.dts
-@@ -0,0 +1,477 @@
+@@ -0,0 +1,478 @@
 +/*
 + * Copyright (c) 2026 Jamyu Li <jamyu@163.com>.
 + *
@@ -209,7 +209,7 @@ index 000000000000..111111111111
 +			sound-dai = <&aiu AIU_HDMI CTRL_OUT>;
 +
 +			codec-0 {
-+				sound-dai = <&hdmi_tx>;
++				sound-dai = <&hdmi_tx 0>;
 +			};
 +		};
 +
@@ -330,6 +330,7 @@ index 000000000000..111111111111
 +};
 +
 +&ethmac {
++	#trigger-source-cells = <0>;
 +	status = "okay";
 +
 +	pinctrl-0 = <&eth_pins>;

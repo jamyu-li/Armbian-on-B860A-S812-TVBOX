@@ -193,7 +193,7 @@
 			sound-dai = <&aiu AIU_HDMI CTRL_OUT>;
 
 			codec-0 {
-				sound-dai = <&hdmi_tx>;
+				sound-dai = <&hdmi_tx 0>;
 			};
 		};
 
@@ -314,6 +314,7 @@
 };
 
 &ethmac {
+	#trigger-source-cells = <0>;
 	status = "okay";
 
 	pinctrl-0 = <&eth_pins>;
